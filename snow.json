@@ -1,9 +1,9 @@
 {
   "source": "NOAA NOHRSC SNODAS via NSIDC G02158",
   "citation": "National Operational Hydrologic Remote Sensing Center. 2004. Snow Data Assimilation System (SNODAS) Data Products at NSIDC, Version 1. Boulder, Colorado USA. NSIDC: National Snow and Ice Data Center. https://doi.org/10.7265/N5TB14TC.",
-  "productDate": "2026-12-07",
-  "validTime": "2026-12-07T06:00:00Z",
-  "generated": "2026-12-08T03:41:15Z",
+  "productDate": "2026-12-08",
+  "validTime": "2026-12-08T06:00:00Z",
+  "generated": "2026-12-09T00:53:02Z",
   "units": "mm",
   "gridKm": 1,
   "points": [
@@ -13,7 +13,7 @@
       "lat": 47.527755,
       "lon": -120.820866,
       "heightFt": 3435,
-      "depthMm": 311
+      "depthMm": 295
     },
     {
       "id": "water-colchuck-lake",
@@ -21,7 +21,7 @@
       "lat": 47.493152,
       "lon": -120.833794,
       "heightFt": 5571,
-      "depthMm": 786
+      "depthMm": 803
     },
     {
       "id": "landmark-aasgard-pass",
@@ -29,7 +29,7 @@
       "lat": 47.480785,
       "lon": -120.822454,
       "heightFt": 7792,
-      "depthMm": 804
+      "depthMm": 806
     },
     {
       "id": "water-perfection-lake",
@@ -37,7 +37,7 @@
       "lat": 47.480206,
       "lon": -120.797163,
       "heightFt": 7100,
-      "depthMm": 890
+      "depthMm": 896
     },
     {
       "id": "water-lake-viviane",
@@ -45,7 +45,7 @@
       "lat": 47.482487,
       "lon": -120.78378,
       "heightFt": 6785,
-      "depthMm": 921
+      "depthMm": 926
     },
     {
       "id": "water-snow-lakes",
@@ -61,7 +61,7 @@
       "lat": 47.4945,
       "lon": -120.7406,
       "heightFt": 4934,
-      "depthMm": 636
+      "depthMm": 632
     },
     {
       "id": "access-snow-lakes-trailhead",
@@ -69,7 +69,7 @@
       "lat": 47.544083,
       "lon": -120.709661,
       "heightFt": 1299,
-      "depthMm": 150
+      "depthMm": 149
     }
   ],
   "snotel": [
@@ -77,7 +77,7 @@
       "triplet": "1338:WA:SNTL",
       "name": "Icicle Creek",
       "elevationFt": 4550,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "depthIn": 9
     }
   ]
